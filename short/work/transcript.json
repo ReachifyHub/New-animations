@@ -1,0 +1,1096 @@
+{
+  "transcript": "Imagine being so hated that someone digs up your corpse just to put you on trial. In the year 897, something unbelievable happened in Rome. Pope Formosus had been dead for nine months when his successor, Pope Stephen the sixth, ordered his body exhumed. But this wasn't a burial ceremony. They dressed the decomposing corpse in full papal clothing, placed it on a throne, and dragged it into a courtroom. Then the new pope began questioning him. A dead man was officially being prosecuted. Since Formosus couldn't defend himself, a deacon was appointed to answer the accusations. The verdict? Guilty. They stripped away his papal clothing, cut three fingers from his right hand, and threw his body into the Tiber River. But here's the twist. The public was so outraged that Stephen himself was eventually imprisoned and killed. A dead pope had been punished, and the man who ordered it paid with his own life.",
+  "duration": 0,
+  "words": [
+    {
+      "word": "imagine",
+      "start": 0.0,
+      "end": 0.48,
+      "confidence": 0.9995117,
+      "punctuated_word": "Imagine"
+    },
+    {
+      "word": "being",
+      "start": 0.48,
+      "end": 0.88,
+      "confidence": 1.0,
+      "punctuated_word": "being"
+    },
+    {
+      "word": "so",
+      "start": 0.88,
+      "end": 1.1999999,
+      "confidence": 1.0,
+      "punctuated_word": "so"
+    },
+    {
+      "word": "hated",
+      "start": 1.1999999,
+      "end": 1.9199998,
+      "confidence": 0.99902344,
+      "punctuated_word": "hated"
+    },
+    {
+      "word": "that",
+      "start": 1.92,
+      "end": 2.1599998,
+      "confidence": 0.99609375,
+      "punctuated_word": "that"
+    },
+    {
+      "word": "someone",
+      "start": 2.1599998,
+      "end": 2.48,
+      "confidence": 1.0,
+      "punctuated_word": "someone"
+    },
+    {
+      "word": "digs",
+      "start": 2.48,
+      "end": 2.8799999,
+      "confidence": 0.99902344,
+      "punctuated_word": "digs"
+    },
+    {
+      "word": "up",
+      "start": 2.8799999,
+      "end": 2.96,
+      "confidence": 1.0,
+      "punctuated_word": "up"
+    },
+    {
+      "word": "your",
+      "start": 2.96,
+      "end": 3.1999998,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "corpse",
+      "start": 3.1999998,
+      "end": 3.6,
+      "confidence": 1.0,
+      "punctuated_word": "corpse"
+    },
+    {
+      "word": "just",
+      "start": 3.6,
+      "end": 3.9199998,
+      "confidence": 0.99902344,
+      "punctuated_word": "just"
+    },
+    {
+      "word": "to",
+      "start": 3.9199998,
+      "end": 4.08,
+      "confidence": 0.9980469,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "put",
+      "start": 4.08,
+      "end": 4.24,
+      "confidence": 1.0,
+      "punctuated_word": "put"
+    },
+    {
+      "word": "you",
+      "start": 4.24,
+      "end": 4.4,
+      "confidence": 1.0,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "on",
+      "start": 4.4,
+      "end": 4.56,
+      "confidence": 1.0,
+      "punctuated_word": "on"
+    },
+    {
+      "word": "trial",
+      "start": 4.56,
+      "end": 5.12,
+      "confidence": 0.99853516,
+      "punctuated_word": "trial."
+    },
+    {
+      "word": "in",
+      "start": 5.68,
+      "end": 6.0,
+      "confidence": 1.0,
+      "punctuated_word": "In"
+    },
+    {
+      "word": "the",
+      "start": 6.0,
+      "end": 6.08,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "year",
+      "start": 6.08,
+      "end": 6.3199997,
+      "confidence": 1.0,
+      "punctuated_word": "year"
+    },
+    {
+      "word": "897",
+      "start": 6.3199997,
+      "end": 7.3599997,
+      "confidence": 0.99576825,
+      "punctuated_word": "897,"
+    },
+    {
+      "word": "something",
+      "start": 7.3599997,
+      "end": 8.0,
+      "confidence": 1.0,
+      "punctuated_word": "something"
+    },
+    {
+      "word": "unbelievable",
+      "start": 8.0,
+      "end": 8.72,
+      "confidence": 1.0,
+      "punctuated_word": "unbelievable"
+    },
+    {
+      "word": "happened",
+      "start": 8.72,
+      "end": 9.04,
+      "confidence": 1.0,
+      "punctuated_word": "happened"
+    },
+    {
+      "word": "in",
+      "start": 9.04,
+      "end": 9.28,
+      "confidence": 1.0,
+      "punctuated_word": "in"
+    },
+    {
+      "word": "rome",
+      "start": 9.28,
+      "end": 9.839999,
+      "confidence": 0.9995117,
+      "punctuated_word": "Rome."
+    },
+    {
+      "word": "pope",
+      "start": 10.0,
+      "end": 10.32,
+      "confidence": 0.99902344,
+      "punctuated_word": "Pope"
+    },
+    {
+      "word": "formosus",
+      "start": 10.32,
+      "end": 10.96,
+      "confidence": 0.9326172,
+      "punctuated_word": "Formosus"
+    },
+    {
+      "word": "had",
+      "start": 10.96,
+      "end": 11.2,
+      "confidence": 0.99902344,
+      "punctuated_word": "had"
+    },
+    {
+      "word": "been",
+      "start": 11.2,
+      "end": 11.36,
+      "confidence": 1.0,
+      "punctuated_word": "been"
+    },
+    {
+      "word": "dead",
+      "start": 11.36,
+      "end": 11.599999,
+      "confidence": 1.0,
+      "punctuated_word": "dead"
+    },
+    {
+      "word": "for",
+      "start": 11.599999,
+      "end": 11.84,
+      "confidence": 1.0,
+      "punctuated_word": "for"
+    },
+    {
+      "word": "nine",
+      "start": 11.84,
+      "end": 12.08,
+      "confidence": 1.0,
+      "punctuated_word": "nine"
+    },
+    {
+      "word": "months",
+      "start": 12.08,
+      "end": 12.559999,
+      "confidence": 1.0,
+      "punctuated_word": "months"
+    },
+    {
+      "word": "when",
+      "start": 12.559999,
+      "end": 12.96,
+      "confidence": 0.9614258,
+      "punctuated_word": "when"
+    },
+    {
+      "word": "his",
+      "start": 12.96,
+      "end": 13.2,
+      "confidence": 1.0,
+      "punctuated_word": "his"
+    },
+    {
+      "word": "successor",
+      "start": 13.2,
+      "end": 13.759999,
+      "confidence": 0.9904785,
+      "punctuated_word": "successor,"
+    },
+    {
+      "word": "pope",
+      "start": 13.759999,
+      "end": 14.0,
+      "confidence": 0.6826172,
+      "punctuated_word": "Pope"
+    },
+    {
+      "word": "stephen",
+      "start": 14.0,
+      "end": 14.4,
+      "confidence": 0.93847656,
+      "punctuated_word": "Stephen"
+    },
+    {
+      "word": "the",
+      "start": 14.4,
+      "end": 14.639999,
+      "confidence": 0.97314453,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "sixth",
+      "start": 14.639999,
+      "end": 14.88,
+      "confidence": 0.9777832,
+      "punctuated_word": "sixth,"
+    },
+    {
+      "word": "ordered",
+      "start": 15.245,
+      "end": 15.725,
+      "confidence": 1.0,
+      "punctuated_word": "ordered"
+    },
+    {
+      "word": "his",
+      "start": 15.725,
+      "end": 15.885,
+      "confidence": 1.0,
+      "punctuated_word": "his"
+    },
+    {
+      "word": "body",
+      "start": 15.885,
+      "end": 16.285,
+      "confidence": 1.0,
+      "punctuated_word": "body"
+    },
+    {
+      "word": "exhumed",
+      "start": 16.285,
+      "end": 17.085,
+      "confidence": 0.95129395,
+      "punctuated_word": "exhumed."
+    },
+    {
+      "word": "but",
+      "start": 17.325,
+      "end": 17.565,
+      "confidence": 1.0,
+      "punctuated_word": "But"
+    },
+    {
+      "word": "this",
+      "start": 17.565,
+      "end": 17.725,
+      "confidence": 1.0,
+      "punctuated_word": "this"
+    },
+    {
+      "word": "wasn't",
+      "start": 17.725,
+      "end": 18.045,
+      "confidence": 1.0,
+      "punctuated_word": "wasn't"
+    },
+    {
+      "word": "a",
+      "start": 18.045,
+      "end": 18.205,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "burial",
+      "start": 18.205,
+      "end": 18.525,
+      "confidence": 1.0,
+      "punctuated_word": "burial"
+    },
+    {
+      "word": "ceremony",
+      "start": 18.525,
+      "end": 19.244999,
+      "confidence": 0.99902344,
+      "punctuated_word": "ceremony."
+    },
+    {
+      "word": "they",
+      "start": 19.565,
+      "end": 19.805,
+      "confidence": 1.0,
+      "punctuated_word": "They"
+    },
+    {
+      "word": "dressed",
+      "start": 19.805,
+      "end": 20.125,
+      "confidence": 0.9614258,
+      "punctuated_word": "dressed"
+    },
+    {
+      "word": "the",
+      "start": 20.125,
+      "end": 20.285,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "decomposing",
+      "start": 20.285,
+      "end": 20.845,
+      "confidence": 1.0,
+      "punctuated_word": "decomposing"
+    },
+    {
+      "word": "corpse",
+      "start": 20.845,
+      "end": 21.244999,
+      "confidence": 1.0,
+      "punctuated_word": "corpse"
+    },
+    {
+      "word": "in",
+      "start": 21.244999,
+      "end": 21.485,
+      "confidence": 1.0,
+      "punctuated_word": "in"
+    },
+    {
+      "word": "full",
+      "start": 21.485,
+      "end": 21.805,
+      "confidence": 0.9921875,
+      "punctuated_word": "full"
+    },
+    {
+      "word": "papal",
+      "start": 21.805,
+      "end": 22.205,
+      "confidence": 0.9946289,
+      "punctuated_word": "papal"
+    },
+    {
+      "word": "clothing",
+      "start": 22.205,
+      "end": 22.925,
+      "confidence": 0.9995117,
+      "punctuated_word": "clothing,"
+    },
+    {
+      "word": "placed",
+      "start": 23.005,
+      "end": 23.325,
+      "confidence": 0.9604492,
+      "punctuated_word": "placed"
+    },
+    {
+      "word": "it",
+      "start": 23.325,
+      "end": 23.404999,
+      "confidence": 1.0,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "on",
+      "start": 23.404999,
+      "end": 23.564999,
+      "confidence": 1.0,
+      "punctuated_word": "on"
+    },
+    {
+      "word": "a",
+      "start": 23.564999,
+      "end": 23.724998,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "throne",
+      "start": 23.724998,
+      "end": 24.285,
+      "confidence": 0.98583984,
+      "punctuated_word": "throne,"
+    },
+    {
+      "word": "and",
+      "start": 24.445,
+      "end": 24.605,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "dragged",
+      "start": 24.605,
+      "end": 24.925,
+      "confidence": 1.0,
+      "punctuated_word": "dragged"
+    },
+    {
+      "word": "it",
+      "start": 24.925,
+      "end": 25.085,
+      "confidence": 1.0,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "into",
+      "start": 25.085,
+      "end": 25.325,
+      "confidence": 1.0,
+      "punctuated_word": "into"
+    },
+    {
+      "word": "a",
+      "start": 25.325,
+      "end": 25.404999,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "courtroom",
+      "start": 25.404999,
+      "end": 26.204998,
+      "confidence": 0.98307294,
+      "punctuated_word": "courtroom."
+    },
+    {
+      "word": "then",
+      "start": 26.525,
+      "end": 26.765,
+      "confidence": 1.0,
+      "punctuated_word": "Then"
+    },
+    {
+      "word": "the",
+      "start": 26.765,
+      "end": 26.925,
+      "confidence": 0.9970703,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "new",
+      "start": 26.925,
+      "end": 27.085,
+      "confidence": 1.0,
+      "punctuated_word": "new"
+    },
+    {
+      "word": "pope",
+      "start": 27.085,
+      "end": 27.325,
+      "confidence": 0.9975586,
+      "punctuated_word": "pope"
+    },
+    {
+      "word": "began",
+      "start": 27.325,
+      "end": 27.645,
+      "confidence": 0.99902344,
+      "punctuated_word": "began"
+    },
+    {
+      "word": "questioning",
+      "start": 27.645,
+      "end": 28.125,
+      "confidence": 1.0,
+      "punctuated_word": "questioning"
+    },
+    {
+      "word": "him",
+      "start": 28.125,
+      "end": 28.285,
+      "confidence": 0.99658203,
+      "punctuated_word": "him."
+    },
+    {
+      "word": "a",
+      "start": 28.83,
+      "end": 29.15,
+      "confidence": 1.0,
+      "punctuated_word": "A"
+    },
+    {
+      "word": "dead",
+      "start": 29.15,
+      "end": 29.39,
+      "confidence": 1.0,
+      "punctuated_word": "dead"
+    },
+    {
+      "word": "man",
+      "start": 29.39,
+      "end": 29.630001,
+      "confidence": 1.0,
+      "punctuated_word": "man"
+    },
+    {
+      "word": "was",
+      "start": 29.630001,
+      "end": 29.95,
+      "confidence": 1.0,
+      "punctuated_word": "was"
+    },
+    {
+      "word": "officially",
+      "start": 29.95,
+      "end": 30.51,
+      "confidence": 1.0,
+      "punctuated_word": "officially"
+    },
+    {
+      "word": "being",
+      "start": 30.51,
+      "end": 30.75,
+      "confidence": 1.0,
+      "punctuated_word": "being"
+    },
+    {
+      "word": "prosecuted",
+      "start": 30.75,
+      "end": 31.63,
+      "confidence": 0.99934894,
+      "punctuated_word": "prosecuted."
+    },
+    {
+      "word": "since",
+      "start": 32.03,
+      "end": 32.35,
+      "confidence": 1.0,
+      "punctuated_word": "Since"
+    },
+    {
+      "word": "formosus",
+      "start": 32.35,
+      "end": 32.91,
+      "confidence": 0.90185547,
+      "punctuated_word": "Formosus"
+    },
+    {
+      "word": "couldn't",
+      "start": 32.91,
+      "end": 33.15,
+      "confidence": 1.0,
+      "punctuated_word": "couldn't"
+    },
+    {
+      "word": "defend",
+      "start": 33.15,
+      "end": 33.47,
+      "confidence": 1.0,
+      "punctuated_word": "defend"
+    },
+    {
+      "word": "himself",
+      "start": 33.47,
+      "end": 33.95,
+      "confidence": 0.9995117,
+      "punctuated_word": "himself,"
+    },
+    {
+      "word": "a",
+      "start": 33.95,
+      "end": 34.03,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "deacon",
+      "start": 34.03,
+      "end": 34.35,
+      "confidence": 1.0,
+      "punctuated_word": "deacon"
+    },
+    {
+      "word": "was",
+      "start": 34.35,
+      "end": 34.510002,
+      "confidence": 1.0,
+      "punctuated_word": "was"
+    },
+    {
+      "word": "appointed",
+      "start": 34.510002,
+      "end": 34.83,
+      "confidence": 1.0,
+      "punctuated_word": "appointed"
+    },
+    {
+      "word": "to",
+      "start": 34.83,
+      "end": 35.07,
+      "confidence": 1.0,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "answer",
+      "start": 35.07,
+      "end": 35.39,
+      "confidence": 1.0,
+      "punctuated_word": "answer"
+    },
+    {
+      "word": "the",
+      "start": 35.39,
+      "end": 35.55,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "accusations",
+      "start": 35.55,
+      "end": 36.43,
+      "confidence": 1.0,
+      "punctuated_word": "accusations."
+    },
+    {
+      "word": "the",
+      "start": 36.75,
+      "end": 36.91,
+      "confidence": 1.0,
+      "punctuated_word": "The"
+    },
+    {
+      "word": "verdict",
+      "start": 36.91,
+      "end": 37.63,
+      "confidence": 0.9185791,
+      "punctuated_word": "verdict?"
+    },
+    {
+      "word": "guilty",
+      "start": 37.79,
+      "end": 38.59,
+      "confidence": 0.99869794,
+      "punctuated_word": "Guilty."
+    },
+    {
+      "word": "they",
+      "start": 38.83,
+      "end": 39.07,
+      "confidence": 1.0,
+      "punctuated_word": "They"
+    },
+    {
+      "word": "stripped",
+      "start": 39.07,
+      "end": 39.47,
+      "confidence": 0.99902344,
+      "punctuated_word": "stripped"
+    },
+    {
+      "word": "away",
+      "start": 39.47,
+      "end": 39.71,
+      "confidence": 1.0,
+      "punctuated_word": "away"
+    },
+    {
+      "word": "his",
+      "start": 39.71,
+      "end": 39.87,
+      "confidence": 1.0,
+      "punctuated_word": "his"
+    },
+    {
+      "word": "papal",
+      "start": 39.87,
+      "end": 40.19,
+      "confidence": 0.9970703,
+      "punctuated_word": "papal"
+    },
+    {
+      "word": "clothing",
+      "start": 40.19,
+      "end": 40.510002,
+      "confidence": 0.99902344,
+      "punctuated_word": "clothing,"
+    },
+    {
+      "word": "cut",
+      "start": 40.925,
+      "end": 41.405,
+      "confidence": 1.0,
+      "punctuated_word": "cut"
+    },
+    {
+      "word": "three",
+      "start": 41.405,
+      "end": 41.725,
+      "confidence": 1.0,
+      "punctuated_word": "three"
+    },
+    {
+      "word": "fingers",
+      "start": 41.725,
+      "end": 42.125,
+      "confidence": 1.0,
+      "punctuated_word": "fingers"
+    },
+    {
+      "word": "from",
+      "start": 42.125,
+      "end": 42.364998,
+      "confidence": 1.0,
+      "punctuated_word": "from"
+    },
+    {
+      "word": "his",
+      "start": 42.364998,
+      "end": 42.524998,
+      "confidence": 1.0,
+      "punctuated_word": "his"
+    },
+    {
+      "word": "right",
+      "start": 42.524998,
+      "end": 42.684998,
+      "confidence": 1.0,
+      "punctuated_word": "right"
+    },
+    {
+      "word": "hand",
+      "start": 42.684998,
+      "end": 43.245,
+      "confidence": 0.98339844,
+      "punctuated_word": "hand,"
+    },
+    {
+      "word": "and",
+      "start": 43.485,
+      "end": 43.565,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "threw",
+      "start": 43.565,
+      "end": 43.885,
+      "confidence": 0.9980469,
+      "punctuated_word": "threw"
+    },
+    {
+      "word": "his",
+      "start": 43.885,
+      "end": 44.045,
+      "confidence": 1.0,
+      "punctuated_word": "his"
+    },
+    {
+      "word": "body",
+      "start": 44.045,
+      "end": 44.285,
+      "confidence": 1.0,
+      "punctuated_word": "body"
+    },
+    {
+      "word": "into",
+      "start": 44.285,
+      "end": 44.524998,
+      "confidence": 1.0,
+      "punctuated_word": "into"
+    },
+    {
+      "word": "the",
+      "start": 44.524998,
+      "end": 44.684998,
+      "confidence": 0.99902344,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "tiber",
+      "start": 44.684998,
+      "end": 45.005,
+      "confidence": 0.99365234,
+      "punctuated_word": "Tiber"
+    },
+    {
+      "word": "river",
+      "start": 45.005,
+      "end": 45.725,
+      "confidence": 0.8654785,
+      "punctuated_word": "River."
+    },
+    {
+      "word": "but",
+      "start": 45.885,
+      "end": 46.045,
+      "confidence": 1.0,
+      "punctuated_word": "But"
+    },
+    {
+      "word": "here's",
+      "start": 46.045,
+      "end": 46.364998,
+      "confidence": 0.9995117,
+      "punctuated_word": "here's"
+    },
+    {
+      "word": "the",
+      "start": 46.364998,
+      "end": 46.525,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "twist",
+      "start": 46.525,
+      "end": 47.085,
+      "confidence": 0.9440918,
+      "punctuated_word": "twist."
+    },
+    {
+      "word": "the",
+      "start": 47.325,
+      "end": 47.485,
+      "confidence": 1.0,
+      "punctuated_word": "The"
+    },
+    {
+      "word": "public",
+      "start": 47.485,
+      "end": 47.805,
+      "confidence": 1.0,
+      "punctuated_word": "public"
+    },
+    {
+      "word": "was",
+      "start": 47.805,
+      "end": 48.045,
+      "confidence": 1.0,
+      "punctuated_word": "was"
+    },
+    {
+      "word": "so",
+      "start": 48.045,
+      "end": 48.285,
+      "confidence": 1.0,
+      "punctuated_word": "so"
+    },
+    {
+      "word": "outraged",
+      "start": 48.285,
+      "end": 48.845,
+      "confidence": 0.9996745,
+      "punctuated_word": "outraged"
+    },
+    {
+      "word": "that",
+      "start": 48.845,
+      "end": 49.085,
+      "confidence": 0.99902344,
+      "punctuated_word": "that"
+    },
+    {
+      "word": "stephen",
+      "start": 49.085,
+      "end": 49.485,
+      "confidence": 0.97265625,
+      "punctuated_word": "Stephen"
+    },
+    {
+      "word": "himself",
+      "start": 49.485,
+      "end": 49.885,
+      "confidence": 0.99609375,
+      "punctuated_word": "himself"
+    },
+    {
+      "word": "was",
+      "start": 49.885,
+      "end": 50.125,
+      "confidence": 1.0,
+      "punctuated_word": "was"
+    },
+    {
+      "word": "eventually",
+      "start": 50.125,
+      "end": 50.605,
+      "confidence": 0.99902344,
+      "punctuated_word": "eventually"
+    },
+    {
+      "word": "imprisoned",
+      "start": 50.605,
+      "end": 51.245,
+      "confidence": 1.0,
+      "punctuated_word": "imprisoned"
+    },
+    {
+      "word": "and",
+      "start": 51.245,
+      "end": 51.405,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "killed",
+      "start": 51.405,
+      "end": 51.725,
+      "confidence": 0.9995117,
+      "punctuated_word": "killed."
+    },
+    {
+      "word": "a",
+      "start": 52.404938,
+      "end": 52.644936,
+      "confidence": 1.0,
+      "punctuated_word": "A"
+    },
+    {
+      "word": "dead",
+      "start": 52.644936,
+      "end": 52.884937,
+      "confidence": 1.0,
+      "punctuated_word": "dead"
+    },
+    {
+      "word": "pope",
+      "start": 52.884937,
+      "end": 53.204937,
+      "confidence": 0.98657227,
+      "punctuated_word": "pope"
+    },
+    {
+      "word": "had",
+      "start": 53.204937,
+      "end": 53.444935,
+      "confidence": 1.0,
+      "punctuated_word": "had"
+    },
+    {
+      "word": "been",
+      "start": 53.444935,
+      "end": 53.604935,
+      "confidence": 1.0,
+      "punctuated_word": "been"
+    },
+    {
+      "word": "punished",
+      "start": 53.604935,
+      "end": 54.324936,
+      "confidence": 0.95947266,
+      "punctuated_word": "punished,"
+    },
+    {
+      "word": "and",
+      "start": 54.404938,
+      "end": 54.724937,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "the",
+      "start": 54.724937,
+      "end": 54.884937,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "man",
+      "start": 54.884937,
+      "end": 55.044937,
+      "confidence": 1.0,
+      "punctuated_word": "man"
+    },
+    {
+      "word": "who",
+      "start": 55.044937,
+      "end": 55.204937,
+      "confidence": 1.0,
+      "punctuated_word": "who"
+    },
+    {
+      "word": "ordered",
+      "start": 55.204937,
+      "end": 55.524937,
+      "confidence": 1.0,
+      "punctuated_word": "ordered"
+    },
+    {
+      "word": "it",
+      "start": 55.524937,
+      "end": 55.764935,
+      "confidence": 0.99902344,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "paid",
+      "start": 55.764935,
+      "end": 56.164936,
+      "confidence": 0.9770508,
+      "punctuated_word": "paid"
+    },
+    {
+      "word": "with",
+      "start": 56.164936,
+      "end": 56.324936,
+      "confidence": 1.0,
+      "punctuated_word": "with"
+    },
+    {
+      "word": "his",
+      "start": 56.324936,
+      "end": 56.484936,
+      "confidence": 1.0,
+      "punctuated_word": "his"
+    },
+    {
+      "word": "own",
+      "start": 56.484936,
+      "end": 56.644936,
+      "confidence": 1.0,
+      "punctuated_word": "own"
+    },
+    {
+      "word": "life",
+      "start": 56.644936,
+      "end": 56.964935,
+      "confidence": 1.0,
+      "punctuated_word": "life."
+    }
+  ],
+  "metadata": {
+    "model": "deepgram-nova-3",
+    "language": "en",
+    "confidence": 0
+  }
+}

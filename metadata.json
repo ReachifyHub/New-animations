@@ -1,0 +1,6 @@
+{
+  "name": "The Cadaver Synod — 897 AD Animated Short",
+  "description": "A vertical 1080x1920 animated cartoon short telling the true 897 AD story of Pope Formosus and Pope Stephen VI, synchronized to narration with custom medieval score and SFX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
